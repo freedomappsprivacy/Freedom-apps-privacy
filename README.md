@@ -98,6 +98,7 @@ Curated and expanded from the biggest lists in the space.
 - [Notes & Knowledge](#notes--knowledge)
 - [Office Suites](#office-suites)
 - [Project & Task Management](#project--task-management)
+- [Scheduling & Booking](#scheduling--booking)
 - [PDF Tools](#pdf-tools)
 - [Personal Finance](#personal-finance)
 
@@ -813,6 +814,14 @@ Other must-have FOSS Android apps (all on F-Droid unless noted).
 | [OpenProject](https://www.openproject.org) | ✅ | ⭐⭐⭐⭐⭐ | Self | Full PM suite, Gantt (Community = FOSS) |
 | [Planka](https://planka.app) | ✅ | ⭐⭐⭐⭐ | Self | Realtime Trello alternative |
 | [Tasks.org](https://tasks.org) | ✅ | ⭐⭐⭐⭐⭐ | And | CalDAV to-do lists |
+
+## Scheduling & Booking
+
+| App | FOSS | Privacy | Platform | Note |
+|---|---|---|---|---|
+| [Tymeslot](https://github.com/Tymeslot/tymeslot) | ✅ | ⭐⭐⭐⭐ | Self | Calendly alt; booking pages + calendar sync (CalDAV), AGPL-3, no third-party trackers. Young project |
+| [Rallly](https://rallly.co) | ✅ | ⭐⭐⭐⭐ | Self | Doodle alt; group meeting polls, AGPL-3. Free for single-user self-hosting, multi-user asks for a license key |
+| [Cal.diy](https://github.com/calcom/cal.diy) | ✅ | ⭐⭐⭐ | Self | Community edition of Cal.com under MIT. Cal.com itself went closed source in 2026, self-hosting Cal.diy is at your own risk |
 
 ## PDF Tools
 
