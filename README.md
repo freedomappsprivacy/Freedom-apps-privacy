@@ -1080,6 +1080,8 @@ Other must-have FOSS Android apps (all on F-Droid unless noted).
   Annotate/handwrite on PDFs
 - **[Okular](https://okular.kde.org)** · ✅ · ⭐⭐⭐⭐⭐ · `Lin/Win/Mac`\
   KDE document/PDF viewer + annotation
+- **[500Toolbox](https://www.500toolbox.com/)** · ❌ · ⭐⭐ · `Web`\
+Hosted toolbox with 518 free tools, including 32 PDF tools. 467 tools run on the user's device and 51 heavier conversions process on the server with files deleted after processing. Closed source, with optional analytics and ads on tool pages.
 
 ## Personal Finance
 
