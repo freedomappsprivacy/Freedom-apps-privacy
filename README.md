@@ -1149,6 +1149,8 @@ Other must-have FOSS Android apps (all on F-Droid unless noted).
   3D + video editing/compositing
 - **[DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)** · ❌ · ⭐⭐⭐\
   Freeware pro-grade, closed source
+- **[Offline GIF Editor](https://offlinegifeditor.com)** · ❌ · ⭐⭐⭐⭐⭐\
+  100% browser-local GIF/WebP/APNG editor & compressor (zero uploads, zero login, zero ads)
 
 ## Media Downloaders
 
