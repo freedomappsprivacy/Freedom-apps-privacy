@@ -576,6 +576,8 @@ Interconnected, independently-run servers (ActivityPub). All FOSS, all self-host
   Simple encrypted CLI file transfer between any 2 machines
 - **[Send (Tumpi)](https://github.com/timvisee/send)** · ✅ · ⭐⭐⭐⭐ · `Self/Web`\
   Revival of Firefox Send, E2EE file sharing
+- **[Gibbit](https://play.google.com/store/apps/details?id=app.gibbit.share)** · ❌ · `And`\
+  Local phone-to-phone transfer of photos, files, folders, text, and apps. No account and no cloud copy.
 
 ---
 
