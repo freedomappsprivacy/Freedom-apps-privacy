@@ -1243,6 +1243,8 @@ Run models locally — your prompts never leave your machine.
   Local speech-to-text
 - **[LM Studio](https://lmstudio.ai)** · ❌ · ⭐⭐⭐⭐\
   Free (closed) local LLM GUI
+- **[yoio](https://yoio.is-a.bot)** · ✅\
+  Brazilian open-source (MIT) Android chatbot with no AI or language model: rule-based YIO-3 engine that learns words from conversation in Portuguese. Source: https://github.com/bitchballout/yoio-bot
 
 ---
 
