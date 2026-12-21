@@ -59,6 +59,7 @@ Curated and expanded from the biggest lists in the space.
 - [Secure Data Wiping](#secure-data-wiping)
 - [Antivirus & Scanning](#antivirus--scanning)
 - [Online Privacy Test Tools](#online-privacy-test-tools)
+- [Data Broker Opt-Out](#data-broker-opt-out)
 
 **🌍 Network & Anonymity**
 - [VPN & Mesh Networking](#vpn--mesh-networking)
@@ -691,6 +692,11 @@ Free web tools to check your own exposure (no install needed).
   IP, DNS, WebRTC leak testing
 - **[VirusTotal](https://www.virustotal.com)**\
   Scan a file/URL against many AV engines
+
+## Data Broker Opt-Out
+
+- **[F*ck Data Brokers](https://databrokers.dev/)** · ✅ · ⭐⭐⭐⭐⭐ · `Lin/Win/Mac`\
+  Local-first CLI, desktop workflow, and MCP server for preparing and tracking data-access, deletion, and opt-out requests; optional user-owned mail integration is available, and delivery is not treated as proof of deletion
 
 ---
 
