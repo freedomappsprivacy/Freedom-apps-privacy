@@ -1241,6 +1241,8 @@ Run models locally — your prompts never leave your machine.
   Node-based local image-generation
 - **[Whisper.cpp](https://github.com/ggerganov/whisper.cpp)** · ✅ · ⭐⭐⭐⭐⭐\
   Local speech-to-text
+- **[FireVoice](https://github.com/fabwaseem/firevoice)** · ✅ · `Lin/Win/Mac`\
+  Text to speech, voice cloning and dictation on your own computer
 - **[LM Studio](https://lmstudio.ai)** · ❌ · ⭐⭐⭐⭐\
   Free (closed) local LLM GUI
 
