@@ -1286,6 +1286,8 @@ Run models locally — your prompts never leave your machine.
   Wine-based, powers Steam on Linux gaming
 - **[Bottles](https://usebottles.com)** · ✅\
   Friendly Wine prefix manager
+- **[WinHarbor](https://winharbor.hikariserver.com/en)** · ✅\
+  Open local files in Windows apps on Linux through Wine
 - **[Lutris](https://lutris.net)** · ✅\
   Game manager across Wine/Proton/emulators
 - **[WinPodX](https://github.com/kernalix7/winpodx)** · ✅\
