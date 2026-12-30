@@ -1070,6 +1070,14 @@ Other must-have FOSS Android apps (all on F-Droid unless noted).
 - **[Cal.diy](https://github.com/calcom/cal.diy)** · ✅ · ⭐⭐⭐ · `Self`\
   Community edition of Cal.com under MIT. Cal.com itself went closed source in 2026, self-hosting Cal.diy is at your own risk
 
+## Scheduling & Booking
+
+| App | FOSS | Privacy | Platform | Note |
+|---|---|---|---|---|
+| [Tymeslot](https://github.com/Tymeslot/tymeslot) | ✅ | ⭐⭐⭐⭐⭐ | Self | Calendly alt; booking pages + full calendar, AGPL-3, no telemetry, CalDAV |
+| [Cal.com](https://cal.com) | ⚠️ | ⭐⭐⭐⭐ | Self | Calendly alt; self-hostable, mixed licensing (AGPL core) |
+| [Rallly](https://rallly.co) | ✅ | ⭐⭐⭐⭐⭐ | Self | Doodle alt; group meeting-time polls, self-hosted |
+
 ## PDF Tools
 
 - **[Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF)** · ✅ · ⭐⭐⭐⭐⭐ · `Self`\
